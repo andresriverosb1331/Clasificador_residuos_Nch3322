@@ -1,0 +1,15 @@
+path: "c:\\Users\\Andr\xE9s\\Desktop\\MODELOV2\\Yolo_dataset"
+train: images/train
+val: images/val
+test: images/test
+nc: 9
+names:
+- PEBD
+- PP
+- amarillo
+- azul
+- beige
+- cafe
+- gris_claro
+- gris_oscuro
+- verde
